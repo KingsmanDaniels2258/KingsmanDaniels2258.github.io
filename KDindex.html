@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>
+/* ==================================================
+   >>> PUT YOUR WHATSAPP BUSINESS NUMBER HERE <<<
+   Replace 233XXXXXXXXX (keep the quotation marks).
+   This is the ONLY line to change for WhatsApp.
+   ================================================== */
+var WHATSAPP = "233XXXXXXXXX";
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kingsman Digital Solutions | Websites, Branding and Business Services in Kasoa and Accra</title>
+<meta name="description" content="Websites, business plans, company profiles, branding, digital marketing and AI solutions for clients in Kasoa and Accra, Ghana.">
+<meta name="theme-color" content="#0A1128">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1128;--card:#131C3A;--blue:#1E90FF;--silver:#C0C7D1;--gold:#C9A227;--white:#F5F7FA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--navy);color:var(--white);font:400 17px/1.65 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.25}
+h1{font-size:clamp(2rem,8vw,3.4rem);margin-bottom:18px}
+h2{font-size:clamp(1.6rem,6vw,2.3rem);margin-bottom:14px}
+h3{font-size:1.15rem;margin-bottom:8px}
+a{color:var(--blue)}
+p{color:var(--silver);margin-bottom:14px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:var(--navy);border-bottom:1px solid var(--gold)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--white);text-decoration:none;font:700 1rem/1.2 Sora,sans-serif}
+.brand small{display:block;font:500 .72rem Inter,sans-serif;color:var(--gold);letter-spacing:.08em}
+#menuBtn{display:none;background:none;border:1px solid var(--silver);color:var(--white);border-radius:8px;min-width:48px;min-height:48px;font-size:1.3rem}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:var(--silver);text-decoration:none;padding:12px 10px;font-size:.95rem;border-bottom:2px solid transparent}
+nav a[aria-current="page"]{color:var(--white);border-color:var(--blue)}
+.page{padding:48px 0;scroll-margin-top:80px}
+.js .page{display:none}
+.js .page.active{display:block}
+.label{color:var(--gold);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:10px;border:2px solid var(--blue);background:var(--blue);color:var(--navy);font:600 1rem Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--white);border-color:var(--silver)}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin-top:24px}
+.card{background:var(--card);border:1px solid #2A365E;border-top:2px solid var(--gold);border-radius:14px;padding:22px}
+.card a{display:inline-block;padding:10px 0;font-weight:600}
+form{display:grid;gap:14px;max-width:520px;margin-top:20px}
+label{display:grid;gap:6px;font-weight:500}
+input,select,textarea{width:100%;background:var(--card);border:1px solid #47558A;border-radius:10px;color:var(--white);font:400 1rem Inter,sans-serif;padding:14px}
+footer{border-top:1px solid var(--gold);padding:28px 0;text-align:center;font-size:.9rem}
+@media(max-width:820px){
+ .js #menuBtn{display:block}
+ nav{padding-bottom:10px}
+ .js nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--navy);border-bottom:1px solid var(--gold);padding:8px 20px 16px;flex-direction:column}
+ .js nav.open{display:flex}
+ html:not(.js) header{position:static}
+ html:not(.js) .bar{flex-wrap:wrap}
+ .buttons .btn{width:100%}
+}
+
+/* ===== Premium upgrade ===== */
+html{scroll-behavior:smooth}
+body{background:radial-gradient(900px 500px at 90% 0,rgba(30,144,255,.18),transparent 70%),radial-gradient(700px 500px at 0 60%,rgba(201,162,39,.07),transparent 70%),var(--navy);min-height:100vh}
+header{background:rgba(10,17,40,.96)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.hero svg{width:100%;height:auto}
+.grad{background:linear-gradient(90deg,#1E90FF,#C0C7D1);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card{background:linear-gradient(160deg,#18234A,#101834);box-shadow:0 14px 34px rgba(0,0,0,.28);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--blue)}
+.icon{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;background:rgba(30,144,255,.14);border:1px solid rgba(30,144,255,.45);margin-bottom:14px}
+.icon svg{width:28px;height:28px;fill:none;stroke:#C0C7D1;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.shot{padding:0;overflow:hidden}
+.shot>svg{display:block;width:100%;height:auto}
+.shot div.body{padding:20px}
+.sub{margin-top:52px}
+.num{font:700 1.8rem Sora,sans-serif;color:var(--gold);margin-bottom:6px}
+.cta{margin-top:40px;text-align:center;border:1px solid var(--gold);border-radius:18px;padding:30px 20px;background:linear-gradient(135deg,rgba(30,144,255,.2),rgba(19,28,58,.9))}
+.cta .buttons{justify-content:center}
+.wa{position:fixed;right:16px;bottom:16px;z-index:20;width:60px;height:60px;border-radius:50%;border:2px solid var(--white);background:#128C4A;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.wa svg{width:30px;height:30px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round}
+.toast{position:fixed;left:16px;right:16px;bottom:88px;z-index:20;max-width:420px;margin-left:auto;background:var(--white);color:var(--navy);padding:14px 16px;border-radius:12px;font-size:.95rem;display:none}
+.toast.show{display:block}
+footer{background:#070C1D;padding:40px 0 100px;text-align:left;margin-top:30px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px}
+.fgrid a{display:block;color:var(--silver);text-decoration:none;padding:9px 0}
+.copy{border-top:1px solid #2A365E;margin-top:22px;padding-top:18px;margin-bottom:0;text-align:center}
+.page.active>*{animation:rise .6s ease both}
+.page.active .grid>*{animation:rise .6s ease both}
+.page.active .grid>:nth-child(2){animation-delay:.08s}
+.page.active .grid>:nth-child(3){animation-delay:.16s}
+.page.active .grid>:nth-child(n+4){animation-delay:.24s}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+[hidden]{display:none!important}
+.soon{margin-top:24px;text-align:center;border:1px solid var(--gold);border-radius:18px;padding:30px 20px;background:linear-gradient(135deg,rgba(30,144,255,.16),#131C3A)}
+.soon svg{width:46px;height:46px;fill:none;stroke:var(--gold);stroke-width:1.6;margin-bottom:12px}
+.soon p{margin-bottom:0}
+.wa.off{width:auto;border-radius:30px;padding:0 18px 0 14px;display:flex;gap:10px;background:#38415F;border-color:var(--gold);color:#fff;font-size:.85rem;font-weight:600;line-height:1.25;text-decoration:none}
+.btn:disabled{background:#38415F;border-color:#47558A;color:var(--white);cursor:default}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#home">
+   <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="9" fill="#131C3A" stroke="#C9A227"/><path d="M13 12l4 4 4-6 4 6 4-4-2 7H15z" fill="#C9A227"/><text x="21" y="34" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="14" fill="#C0C7D1">KD</text></svg>
+   <span>Kingsman<small>DIGITAL SOLUTIONS</small></span>
+  </a>
+  <button id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <nav id="nav">
+   <a href="#home">Home</a>
+   <a href="#about">About Us</a>
+   <a href="#services">Services</a>
+   <a href="#why">Why Choose Us</a>
+   <a href="#portfolio">Portfolio</a>
+   <a href="#contact">Contact Us</a>
+  </nav>
+ </div>
+</header>
+
+<main class="wrap">
+
+<section class="page" id="home">
+<div class="hero"><div>
+ <div class="label">Kasoa &bull; Accra</div>
+ <h1>Building Ideas.<br><span class="grad">Creating Digital Success.</span></h1>
+ <p>Kingsman Digital Solutions helps businesses, entrepreneurs and organisations in Kasoa and Accra present themselves professionally and grow with confidence online.</p>
+ <div class="buttons">
+  <a class="btn" href="#contact">Start Your Project</a>
+  <a class="btn alt" href="#services">Explore Our Services</a>
+ </div>
+</div>
+<svg viewBox="0 0 400 320" role="img" aria-label="Illustration of a website on a laptop and phone">
+<circle cx="220" cy="150" r="140" fill="#1E90FF" opacity=".1"/>
+<rect x="40" y="55" width="300" height="190" rx="14" fill="#131C3A" stroke="#C0C7D1" stroke-width="3"/>
+<circle cx="62" cy="75" r="4" fill="#C9A227"/><circle cx="76" cy="75" r="4" fill="#C0C7D1"/><circle cx="90" cy="75" r="4" fill="#1E90FF"/>
+<rect x="60" y="98" width="130" height="14" rx="7" fill="#F5F7FA"/><rect x="60" y="122" width="100" height="9" rx="4" fill="#6B7699"/><rect x="60" y="142" width="70" height="24" rx="8" fill="#1E90FF"/>
+<rect x="60" y="184" width="80" height="44" rx="8" fill="#22305C"/><rect x="150" y="184" width="80" height="44" rx="8" fill="#22305C"/>
+<path d="M215 160l25-28 22 12 45-48" fill="none" stroke="#C9A227" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 250h352l-18 20H32z" fill="#C0C7D1"/>
+<g class="float"><rect x="286" y="120" width="92" height="174" rx="18" fill="#0A1128" stroke="#1E90FF" stroke-width="3"/><rect x="298" y="142" width="68" height="44" rx="8" fill="#1E90FF"/><rect x="298" y="198" width="68" height="9" rx="4" fill="#F5F7FA"/><rect x="298" y="215" width="50" height="8" rx="4" fill="#6B7699"/><rect x="298" y="248" width="68" height="22" rx="8" fill="#C9A227"/></g>
+</svg></div>
+<div class="sub"><div class="label">How we work</div><h2>Three simple steps</h2>
+<div class="grid">
+<div class="card"><div class="num">01</div><h3>Discover</h3><p>We listen to your idea, goals and budget.</p></div>
+<div class="card"><div class="num">02</div><h3>Design and build</h3><p>We create your solution and share drafts for your feedback.</p></div>
+<div class="card"><div class="num">03</div><h3>Deliver</h3><p>We refine the work and hand it over with clear guidance.</p></div>
+</div></div>
+<div class="cta"><h2>Ready to start?</h2><p>Tell us what you want to build.</p><div class="buttons"><a class="btn" href="#contact">Send an Enquiry</a></div></div>
+</section>
+
+<section class="page" id="about">
+ <div class="label">About Us</div>
+ <h2>One partner for your digital journey</h2>
+ <p>Kingsman Digital Solutions is a new digital services company based in Kasoa, serving clients in Kasoa and Accra. We bring websites, business documents, branding, marketing and AI tools together, so you can develop your idea with one partner.</p>
+ <div class="grid">
+  <div class="card"><h3>Our mission</h3><p>To turn good ideas into clear, professional and practical digital solutions.</p></div>
+  <div class="card"><h3>Our approach</h3><p>We listen first, explain in plain language and build around your goals and budget.</p></div>
+ </div>
+</section>
+
+<section class="page" id="services">
+ <div class="label">Services</div>
+ <h2>What we can do for you</h2>
+ <div class="grid">
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 13l-2 2 2 2M15 13l2 2-2 2"/></svg></div><h3>Website Development</h3><p>Mobile-friendly websites that explain what you offer and make it easy to contact you.</p><a href="#contact" data-service="Website Development">Request a website &rarr;</a></div>
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 17v-3M12 17v-6M15 17v-4"/></svg></div><h3>Business Plan Writing</h3><p>Structured plans that set out your idea, market, operations and finances.</p><a href="#contact" data-service="Business Plan Writing">Plan my business &rarr;</a></div>
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V5l8-2v18M12 9h8v12M3 21h18M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/></svg></div><h3>Company Profiles</h3><p>Polished profiles that introduce your company to clients and partners.</p><a href="#contact" data-service="Company Profiles">Create my profile &rarr;</a></div>
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3M13 20h7"/></svg></div><h3>Logo and Brand Design</h3><p>A consistent identity that helps people recognise your business.</p><a href="#contact" data-service="Logo and Brand Design">Build my brand &rarr;</a></div>
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l10 5V5L7 10zM8 14l1 6h3l-1-5M20 9v6"/></svg></div><h3>Digital Marketing</h3><p>Content and campaigns designed to reach the right audience.</p><a href="#contact" data-service="Digital Marketing">Grow my visibility &rarr;</a></div>
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3M10 14l2-4 2 4"/></svg></div><h3>AI-Powered Business Solutions</h3><p>Practical AI tools and workflows that help save time on routine tasks.</p><a href="#contact" data-service="AI-Powered Business Solutions">Explore AI options &rarr;</a></div>
+ </div>
+</section>
+
+<section class="page" id="why">
+ <div class="label">Why Choose Us</div>
+ <h2>What you can expect from us</h2>
+ <div class="grid">
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Clear communication</h3><p>You know what we are doing and what it costs before we start.</p></div>
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2.5"/><circle cx="15" cy="17" r="2.5"/></svg></div><h3>Tailored work</h3><p>Your solution is shaped around your business.</p></div>
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg></div><h3>Mobile-first design</h3><p>Built with phone users in mind.</p></div>
+  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6zM8 12l3 3 5-6"/></svg></div><h3>Honest advice</h3><p>We recommend what you need and make no unrealistic promises.</p></div>
+ </div>
+</section>
+
+<section class="page" id="portfolio">
+ <div class="label">Portfolio</div>
+ <h2>Sample concepts</h2>
+ <p>These are demonstration ideas that show our design approach. They are not client work.</p>
+ <div class="grid">
+<div class="card shot"><svg viewBox="0 0 320 190" role="img" aria-label="Food business concept illustration"><rect width="320" height="190" fill="#1B2A57"/><rect x="100" y="16" width="120" height="190" rx="16" fill="#F5F7FA"/><circle cx="160" cy="72" r="34" fill="#C9A227"/><circle cx="160" cy="72" r="22" fill="#E8663C"/><rect x="118" y="120" width="84" height="9" rx="4" fill="#0A1128"/><rect x="118" y="137" width="60" height="7" rx="3" fill="#8A93AD"/><rect x="118" y="157" width="84" height="22" rx="8" fill="#1E90FF"/></svg><div class="body"><div class="label">Concept</div><h3>Food business</h3><p>A one-page website with a menu, prices and a WhatsApp order button.</p></div></div>
+<div class="card shot"><svg viewBox="0 0 320 190" role="img" aria-label="Cleaning company concept illustration"><rect width="320" height="190" fill="#0F3A68"/><g transform="rotate(-6 160 95)"><rect x="96" y="20" width="128" height="160" rx="6" fill="#F5F7FA"/><rect x="96" y="20" width="128" height="55" rx="6" fill="#1E90FF"/><path d="M160 32c10 14 14 20 14 26a14 14 0 01-28 0c0-6 4-12 14-26z" fill="#fff"/><rect x="112" y="92" width="96" height="9" rx="4" fill="#0A1128"/><rect x="112" y="112" width="96" height="6" rx="3" fill="#8A93AD"/><rect x="112" y="126" width="78" height="6" rx="3" fill="#8A93AD"/><rect x="112" y="150" width="44" height="14" rx="5" fill="#C9A227"/></g></svg><div class="body"><div class="label">Concept</div><h3>Cleaning company</h3><p>A company profile presenting services, service areas and contact details.</p></div></div>
+<div class="card shot"><svg viewBox="0 0 320 190" role="img" aria-label="Farming start-up concept illustration"><rect width="320" height="190" fill="#14284A"/><circle cx="250" cy="45" r="22" fill="#C9A227"/><path d="M0 150q80-45 170-10t150-10v60H0z" fill="#2F7D55"/><path d="M0 170q100-30 200 0t120-5v25H0z" fill="#1F5C40"/><rect x="40" y="40" width="130" height="82" rx="8" fill="#F5F7FA"/><path d="M58 106V88M82 106V76M106 106V82M130 106V62M154 106V54" stroke="#1E90FF" stroke-width="12"/></svg><div class="body"><div class="label">Concept</div><h3>Farming start-up</h3><p>A business plan outline covering market, operations and costs.</p></div></div>
+ </div>
+</section>
+
+<section class="page" id="contact">
+ <div class="label">Contact Us</div>
+ <h2>Let&rsquo;s build your idea</h2>
+ <p>Tell us about your business and what you want to achieve.</p>
+ <div class="soon" id="soon">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+  <h3>Contact details coming soon</h3>
+  <p>We are setting up our contact channels. We proudly serve Kasoa and Accra, Ghana.</p>
+ </div>
+ <div class="grid">
+  <div class="card" id="cardPhone" hidden><h3>WhatsApp and phone</h3><p id="showPhone"></p></div>
+  <div class="card" id="cardEmail" hidden><h3>Email</h3><p id="showEmail"></p></div>
+  <div class="card" id="cardAddress" hidden><h3>Address</h3><p id="showAddress"></p></div>
+ </div>
+ <form id="form">
+  <label>Your name<input id="name" required autocomplete="name"></label>
+  <label>Service
+   <select id="service">
+    <option>Website Development</option>
+    <option>Business Plan Writing</option>
+    <option>Company Profiles</option>
+    <option>Logo and Brand Design</option>
+    <option>Digital Marketing</option>
+    <option>AI-Powered Business Solutions</option>
+   </select>
+  </label>
+  <label>Your message<textarea id="message" rows="4" required></textarea></label>
+  <button class="btn" type="submit" id="send" disabled>WhatsApp not yet connected</button>
+  <p id="note" role="status"></p>
+ </form>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="fgrid">
+   <div><h3>Kingsman Digital Solutions</h3><p>Building Ideas. Creating Digital Success.</p><p>Serving Kasoa and Accra, Ghana.</p></div>
+   <div><h3>Explore</h3><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#why">Why Choose Us</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact Us</a></div>
+   <div><h3>Contact</h3><p id="footSoon">Contact details coming soon.</p><p id="footPhone" hidden></p><p id="footEmail" hidden></p><p id="footAddress" hidden></p></div>
+  </div>
+  <p class="copy">&copy; <span id="year">2026</span> Kingsman Digital Solutions</p>
+ </div>
+</footer>
+<div class="toast" id="toast" role="status">Our WhatsApp line is not connected yet. Please check back soon.</div>
+<a class="wa off" id="wa" href="#contact" target="_blank" rel="noopener" aria-label="WhatsApp, not yet connected"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.700 13.600L3 21l4.500-1.200A9 9 0 1012 3z"/><path d="M8.500 8.500c0 4 3 7 7 7l1-1.800-2.300-1.100-1 1c-1.300-.6-2.200-1.500-2.800-2.800l1-1-1.100-2.300z"/></svg><span id="waText">Not yet connected</span></a>
+
+<script>
+/* ===== EDIT YOUR DETAILS HERE ===== */
+var EMAIL    = "";   // your business email
+var ADDRESS  = "";   // your business address
+/* ================================== */
+
+var pages = document.querySelectorAll('.page');
+var links = document.querySelectorAll('nav a');
+var nav = document.getElementById('nav');
+var menuBtn = document.getElementById('menuBtn');
+
+function showPage(){
+  var id = location.hash.slice(1);
+  var target = document.getElementById(id);
+  if(!target || !target.classList.contains('page')) id = 'home';
+  pages.forEach(function(p){ p.classList.toggle('active', p.id === id); });
+  links.forEach(function(a){
+    if(a.getAttribute('href') === '#' + id) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  });
+  nav.classList.remove('open');
+  menuBtn.setAttribute('aria-expanded','false');
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', showPage);
+showPage();
+
+menuBtn.addEventListener('click', function(){
+  menuBtn.setAttribute('aria-expanded', nav.classList.toggle('open'));
+});
+
+document.querySelectorAll('[data-service]').forEach(function(a){
+  a.addEventListener('click', function(){
+    document.getElementById('service').value = a.getAttribute('data-service');
+  });
+});
+
+/* Accepts 0XXXXXXXXX, +233..., and spaces or dashes */
+var number = WHATSAPP.replace(/[\s()+-]/g,'').replace(/^0/,'233');
+var hasNumber = /^\d{11,15}$/.test(number);
+function chatLink(text){ return 'https://wa.me/' + number + '?text=' + encodeURIComponent(text); }
+function el(i){ return document.getElementById(i); }
+function reveal(){ el('soon').hidden = true; el('footSoon').hidden = true; }
+function setText(ids, value){ ids.forEach(function(i){ el(i).textContent = value; el(i).hidden = false; }); reveal(); }
+if(hasNumber){
+  setText(['showPhone','footPhone'], '+' + number);
+  el('cardPhone').hidden = false;
+  el('send').disabled = false;
+  el('send').textContent = 'Send on WhatsApp';
+  el('wa').classList.remove('off');
+  el('wa').setAttribute('aria-label','Enquire on WhatsApp');
+  el('waText').hidden = true;
+}
+if(EMAIL){
+  el('cardEmail').hidden = false;
+  var m = document.createElement('a');
+  m.href = 'mailto:' + EMAIL; m.textContent = EMAIL;
+  document.getElementById('showEmail').replaceChildren(m);
+  setText(['footEmail'], EMAIL);
+}
+if(ADDRESS){ el('cardAddress').hidden = false; setText(['showAddress','footAddress'], ADDRESS); }
+var wa = document.getElementById('wa');
+if(hasNumber) wa.href = chatLink('Hello Kingsman Digital Solutions, I would like to make an enquiry.');
+wa.addEventListener('click', function(e){
+  if(hasNumber) return;   // normal WhatsApp link
+  e.preventDefault();
+  var t = document.getElementById('toast');
+  t.classList.add('show');
+  setTimeout(function(){ t.classList.remove('show'); }, 3500);
+});
+document.getElementById('year').textContent = new Date().getFullYear();
+
+document.getElementById('form').addEventListener('submit', function(e){
+  e.preventDefault();
+  if(!hasNumber){
+    document.getElementById('note').textContent = 'Preview mode: the WhatsApp number has not been added yet.';
+    return;
+  }
+  var text = 'Hello Kingsman Digital Solutions. My name is ' + document.getElementById('name').value +
+    '. Service: ' + document.getElementById('service').value + '. ' + document.getElementById('message').value;
+  location.href = chatLink(text);
+});
+</script>
+</body>
+</html>
