@@ -102,9 +102,16 @@ footer{background:#070C1D;padding:40px 0 100px;text-align:left;margin-top:30px}
 .soon p{margin-bottom:0}
 .wa.off{width:auto;border-radius:30px;padding:0 18px 0 14px;display:flex;gap:10px;background:#38415F;border-color:var(--gold);color:#fff;font-size:.85rem;font-weight:600;line-height:1.25;text-decoration:none}
 .btn:disabled{background:#38415F;border-color:#47558A;color:var(--white);cursor:default}
+
 /* KINGSMAN PREMIUM TECHNOLOGY BRAND */
 
 :root {
+  --navy: #090D16;
+  --card: #111827;
+  --blue: #36D9F5;
+  --silver: #C5CEDA;
+  --gold: #36D9F5;
+  --white: #F7F9FC;
   --bg: #090D16;
   --surface: #111827;
   --accent: #36D9F5;
@@ -114,43 +121,77 @@ footer{background:#070C1D;padding:40px 0 100px;text-align:left;margin-top:30px}
   --border: #29384B;
 }
 
-/* Main website background */
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: var(--bg) !important;
-  color: var(--text);
+  background: #090D16 !important;
+  color: #F7F9FC;
 }
 
-/* Sections and cards */
-section,
-.card,
-.service-card {
-  border-color: var(--border);
+header,
+.site-header {
+  background: #090D16;
+  border-bottom: 1px solid #29384B;
 }
 
-/* Headings */
+.card {
+  background: #111827;
+  border: 1px solid #29384B;
+  border-top: 2px solid #36D9F5;
+}
+
 h1, h2, h3 {
-  color: var(--text);
+  color: #F7F9FC;
 }
 
-/* Links and highlights */
-a {
-  color: var(--accent);
-}
-
-/* Buttons */
-button,
-.btn {
-  background: var(--accent);
-  color: #090D16;
-  border-color: var(--accent);
-}
-
-/* Secondary text */
 p {
-  color: var(--muted);
+  color: #C5CEDA;
 }
 
-   
+a {
+  color: #36D9F5;
+}
+
+.btn,
+button {
+  background: #36D9F5;
+  color: #090D16;
+  border-color: #36D9F5;
+}
+
+.btn.alt {
+  background: transparent;
+  color: #F7F9FC;
+  border-color: #C5CEDA;
+}
+
+.label,
+.num {
+  color: #36D9F5;
+}
+
+.icon {
+  background: rgba(54, 217, 245, .10);
+  border-color: rgba(54, 217, 245, .4);
+}
+
+.icon svg {
+  stroke: #36D9F5;
+}
+
+.cta,
+.soon {
+  background: #111827;
+  border-color: #36D9F5;
+}
+
+footer {
+  background: #070B12;
+  border-color: #29384B;
+}
+
 /* KINGSMAN PREMIUM HEADER */
 
 .site-header {
