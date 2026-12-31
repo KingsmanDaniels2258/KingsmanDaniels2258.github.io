@@ -149,6 +149,76 @@ button,
 p {
   color: var(--muted);
 }
+
+   /* KINGSMAN PREMIUM HEADER */
+
+.site-header {
+  background: #090D16;
+  border-bottom: 1px solid #29384B;
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header .bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #F7F9FC;
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brand small {
+  display: block;
+  color: #36D9F5;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 5px;
+}
+
+#nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+#nav a {
+  color: #C5CEDA;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color .3s ease;
+}
+
+#nav a:hover {
+  color: #36D9F5;
+}
+
+#menuBtn {
+  background: transparent;
+  color: #36D9F5;
+  border: 1px solid #36D9F5;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  #nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
    
 </style>
 <script>document.documentElement.classList.add('js')</script>
